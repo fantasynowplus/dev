@@ -1,839 +1,839 @@
 {
   "season": 2026,
-  "through_week": 12,
+  "through_week": 13,
   "last_n": 3,
-  "updated": "2026-12-07T22:52:19.301Z",
+  "updated": "2026-12-08T21:22:23.535Z",
   "defense": {
     "SF": {
       "QB": {
-        "ppg": 13.72,
-        "l3_ppg": 20.67,
+        "ppg": 14.44,
+        "l3_ppg": 16.31,
         "rank": 25,
-        "l3_rank": 5
+        "l3_rank": 17
       },
       "RB": {
-        "ppg": 18.67,
-        "l3_ppg": 14.03,
+        "ppg": 18.37,
+        "l3_ppg": 15.8,
         "rank": 29,
-        "l3_rank": 31
+        "l3_rank": 27
       },
       "WR": {
-        "ppg": 32.37,
-        "l3_ppg": 52.2,
-        "rank": 14,
-        "l3_rank": 2
+        "ppg": 31.75,
+        "l3_ppg": 31.93,
+        "rank": 17,
+        "l3_rank": 17
       },
       "TE": {
-        "ppg": 12.29,
-        "l3_ppg": 8.13,
-        "rank": 19,
-        "l3_rank": 24
+        "ppg": 12.83,
+        "l3_ppg": 12.43,
+        "rank": 17,
+        "l3_rank": 15
       }
     },
     "GB": {
       "QB": {
-        "ppg": 16.18,
-        "l3_ppg": 10.49,
-        "rank": 17,
-        "l3_rank": 29
+        "ppg": 16,
+        "l3_ppg": 9.33,
+        "rank": 18,
+        "l3_rank": 30
       },
       "RB": {
-        "ppg": 27.5,
-        "l3_ppg": 31.7,
-        "rank": 1,
-        "l3_rank": 7
+        "ppg": 27.33,
+        "l3_ppg": 35.25,
+        "rank": 3,
+        "l3_rank": 1
       },
       "WR": {
-        "ppg": 34.28,
-        "l3_ppg": 27.7,
-        "rank": 7,
-        "l3_rank": 22
+        "ppg": 32.9,
+        "l3_ppg": 15.55,
+        "rank": 12,
+        "l3_rank": 31
       },
       "TE": {
-        "ppg": 9.9,
-        "l3_ppg": 11,
-        "rank": 30,
-        "l3_rank": 14
+        "ppg": 10.1,
+        "l3_ppg": 10,
+        "rank": 31,
+        "l3_rank": 21
       }
     },
     "TEN": {
       "QB": {
-        "ppg": 21.16,
-        "l3_ppg": 26.7,
-        "rank": 4,
-        "l3_rank": 2
+        "ppg": 21.05,
+        "l3_ppg": 24.07,
+        "rank": 3,
+        "l3_rank": 1
       },
       "RB": {
-        "ppg": 22.76,
-        "l3_ppg": 27.67,
+        "ppg": 22.29,
+        "l3_ppg": 26.43,
         "rank": 14,
-        "l3_rank": 10
+        "l3_rank": 9
       },
       "WR": {
-        "ppg": 40.75,
-        "l3_ppg": 49.67,
+        "ppg": 39.33,
+        "l3_ppg": 38.87,
         "rank": 1,
-        "l3_rank": 3
+        "l3_rank": 8
       },
       "TE": {
-        "ppg": 12.88,
-        "l3_ppg": 13.7,
-        "rank": 15,
-        "l3_rank": 7
+        "ppg": 12.48,
+        "l3_ppg": 12.1,
+        "rank": 20,
+        "l3_rank": 16
       }
     },
     "DEN": {
       "QB": {
-        "ppg": 16.09,
-        "l3_ppg": 16.78,
-        "rank": 18,
-        "l3_rank": 13
+        "ppg": 15.64,
+        "l3_ppg": 14.78,
+        "rank": 22,
+        "l3_rank": 22
       },
       "RB": {
-        "ppg": 23.35,
-        "l3_ppg": 22.05,
-        "rank": 12,
-        "l3_rank": 19
+        "ppg": 22.33,
+        "l3_ppg": 18.4,
+        "rank": 13,
+        "l3_rank": 22
       },
       "WR": {
-        "ppg": 29.37,
-        "l3_ppg": 29.1,
-        "rank": 24,
+        "ppg": 29.18,
+        "l3_ppg": 28.4,
+        "rank": 27,
         "l3_rank": 21
       },
       "TE": {
-        "ppg": 16.15,
-        "l3_ppg": 5.7,
-        "rank": 4,
-        "l3_rank": 31
+        "ppg": 15.13,
+        "l3_ppg": 5.13,
+        "rank": 6,
+        "l3_rank": 32
       }
     },
     "LAR": {
       "QB": {
-        "ppg": 12.18,
-        "l3_ppg": 6.52,
+        "ppg": 12.43,
+        "l3_ppg": 12.91,
         "rank": 29,
-        "l3_rank": 32
+        "l3_rank": 25
       },
       "RB": {
-        "ppg": 16.66,
-        "l3_ppg": 8.35,
-        "rank": 32,
-        "l3_rank": 32
+        "ppg": 17.36,
+        "l3_ppg": 19.2,
+        "rank": 31,
+        "l3_rank": 19
       },
       "WR": {
-        "ppg": 26.58,
-        "l3_ppg": 16.9,
+        "ppg": 27.52,
+        "l3_ppg": 33.3,
         "rank": 29,
-        "l3_rank": 31
+        "l3_rank": 13
       },
       "TE": {
-        "ppg": 10.14,
-        "l3_ppg": 6.9,
-        "rank": 27,
-        "l3_rank": 28
+        "ppg": 10.17,
+        "l3_ppg": 6.95,
+        "rank": 30,
+        "l3_rank": 29
       }
     },
     "CLE": {
       "QB": {
-        "ppg": 13.19,
-        "l3_ppg": 16.7,
+        "ppg": 13.1,
+        "l3_ppg": 12.06,
         "rank": 27,
-        "l3_rank": 14
+        "l3_rank": 27
       },
       "RB": {
-        "ppg": 20.29,
-        "l3_ppg": 15.1,
-        "rank": 21,
-        "l3_rank": 30
+        "ppg": 20.08,
+        "l3_ppg": 17.75,
+        "rank": 22,
+        "l3_rank": 23
       },
       "WR": {
-        "ppg": 28.61,
-        "l3_ppg": 25.5,
+        "ppg": 29.76,
+        "l3_ppg": 24.05,
         "rank": 26,
-        "l3_rank": 24
+        "l3_rank": 26
       },
       "TE": {
-        "ppg": 14.5,
-        "l3_ppg": 13.2,
-        "rank": 10,
-        "l3_rank": 8
+        "ppg": 13.94,
+        "l3_ppg": 13.05,
+        "rank": 12,
+        "l3_rank": 13
       }
     },
     "PHI": {
       "QB": {
-        "ppg": 17.86,
-        "l3_ppg": 13.27,
-        "rank": 11,
-        "l3_rank": 25
+        "ppg": 18.25,
+        "l3_ppg": 16.38,
+        "rank": 12,
+        "l3_rank": 16
       },
       "RB": {
-        "ppg": 22.43,
-        "l3_ppg": 23.85,
-        "rank": 17,
-        "l3_rank": 15
+        "ppg": 22.57,
+        "l3_ppg": 23.93,
+        "rank": 12,
+        "l3_rank": 13
       },
       "WR": {
-        "ppg": 38.22,
-        "l3_ppg": 41.35,
-        "rank": 3,
-        "l3_rank": 5
+        "ppg": 39.07,
+        "l3_ppg": 43.7,
+        "rank": 2,
+        "l3_rank": 4
       },
       "TE": {
-        "ppg": 9.95,
-        "l3_ppg": 8.35,
+        "ppg": 10.4,
+        "l3_ppg": 10.7,
         "rank": 28,
-        "l3_rank": 23
+        "l3_rank": 20
       }
     },
     "CHI": {
       "QB": {
-        "ppg": 21.59,
-        "l3_ppg": 16.05,
-        "rank": 3,
-        "l3_rank": 15
+        "ppg": 20.92,
+        "l3_ppg": 15.22,
+        "rank": 4,
+        "l3_rank": 19
       },
       "RB": {
-        "ppg": 22.87,
-        "l3_ppg": 35.1,
-        "rank": 13,
-        "l3_rank": 3
+        "ppg": 21.97,
+        "l3_ppg": 27.43,
+        "rank": 17,
+        "l3_rank": 7
       },
       "WR": {
-        "ppg": 32.25,
-        "l3_ppg": 35.7,
-        "rank": 15,
-        "l3_rank": 9
+        "ppg": 31.3,
+        "l3_ppg": 30.73,
+        "rank": 18,
+        "l3_rank": 18
       },
       "TE": {
-        "ppg": 11.31,
-        "l3_ppg": 10.9,
-        "rank": 24,
-        "l3_rank": 15
+        "ppg": 10.93,
+        "l3_ppg": 9.53,
+        "rank": 25,
+        "l3_rank": 23
       }
     },
     "NO": {
       "QB": {
-        "ppg": 16.77,
-        "l3_ppg": 14.19,
-        "rank": 15,
-        "l3_rank": 23
+        "ppg": 17.43,
+        "l3_ppg": 19.75,
+        "rank": 14,
+        "l3_rank": 7
       },
       "RB": {
-        "ppg": 26.13,
-        "l3_ppg": 21.53,
+        "ppg": 25.32,
+        "l3_ppg": 14.63,
         "rank": 4,
-        "l3_rank": 21
-      },
-      "WR": {
-        "ppg": 27.17,
-        "l3_ppg": 17.33,
-        "rank": 28,
         "l3_rank": 30
       },
+      "WR": {
+        "ppg": 29.93,
+        "l3_ppg": 34.67,
+        "rank": 25,
+        "l3_rank": 10
+      },
       "TE": {
-        "ppg": 15.45,
-        "l3_ppg": 12.93,
-        "rank": 6,
-        "l3_rank": 9
+        "ppg": 14.47,
+        "l3_ppg": 9.77,
+        "rank": 8,
+        "l3_rank": 22
       }
     },
     "IND": {
       "QB": {
         "ppg": 19.55,
-        "l3_ppg": 18.01,
-        "rank": 8,
-        "l3_rank": 11
+        "l3_ppg": 20.64,
+        "rank": 7,
+        "l3_rank": 5
       },
       "RB": {
         "ppg": 23.42,
-        "l3_ppg": 17.37,
+        "l3_ppg": 15.25,
         "rank": 11,
-        "l3_rank": 26
+        "l3_rank": 29
       },
       "WR": {
         "ppg": 33.47,
-        "l3_ppg": 42.52,
+        "l3_ppg": 44.8,
         "rank": 9,
-        "l3_rank": 4
+        "l3_rank": 3
       },
       "TE": {
         "ppg": 12.74,
-        "l3_ppg": 7.87,
-        "rank": 16,
-        "l3_rank": 27
+        "l3_ppg": 11.05,
+        "rank": 18,
+        "l3_rank": 19
       }
     },
     "SEA": {
       "QB": {
-        "ppg": 11.47,
-        "l3_ppg": 15.86,
+        "ppg": 11.4,
+        "l3_ppg": 14.21,
         "rank": 30,
-        "l3_rank": 18
+        "l3_rank": 23
       },
       "RB": {
-        "ppg": 19.63,
-        "l3_ppg": 18.2,
-        "rank": 27,
-        "l3_rank": 25
+        "ppg": 18.77,
+        "l3_ppg": 14.55,
+        "rank": 28,
+        "l3_rank": 31
       },
       "WR": {
-        "ppg": 22.45,
-        "l3_ppg": 15.95,
+        "ppg": 23.37,
+        "l3_ppg": 29.8,
         "rank": 31,
-        "l3_rank": 32
+        "l3_rank": 19
       },
       "TE": {
-        "ppg": 11.27,
-        "l3_ppg": 12.45,
-        "rank": 25,
-        "l3_rank": 12
+        "ppg": 10.96,
+        "l3_ppg": 11.25,
+        "rank": 24,
+        "l3_rank": 17
       }
     },
     "NYG": {
       "QB": {
-        "ppg": 18.06,
-        "l3_ppg": 18.64,
-        "rank": 10,
-        "l3_rank": 9
+        "ppg": 19,
+        "l3_ppg": 20.83,
+        "rank": 9,
+        "l3_rank": 3
       },
       "RB": {
-        "ppg": 19.92,
-        "l3_ppg": 21.63,
-        "rank": 25,
-        "l3_rank": 20
+        "ppg": 20.67,
+        "l3_ppg": 26,
+        "rank": 20,
+        "l3_rank": 10
       },
       "WR": {
-        "ppg": 29.5,
-        "l3_ppg": 32.07,
-        "rank": 23,
-        "l3_rank": 14
+        "ppg": 30.31,
+        "l3_ppg": 32.73,
+        "rank": 22,
+        "l3_rank": 15
       },
       "TE": {
-        "ppg": 12.35,
-        "l3_ppg": 12.5,
-        "rank": 18,
-        "l3_rank": 11
+        "ppg": 13.37,
+        "l3_ppg": 13.83,
+        "rank": 14,
+        "l3_rank": 10
       }
     },
     "CAR": {
       "QB": {
-        "ppg": 17.47,
-        "l3_ppg": 14.21,
+        "ppg": 17.9,
+        "l3_ppg": 18.11,
         "rank": 13,
-        "l3_rank": 22
+        "l3_rank": 11
       },
       "RB": {
-        "ppg": 27.3,
-        "l3_ppg": 33.17,
-        "rank": 2,
-        "l3_rank": 5
+        "ppg": 27.54,
+        "l3_ppg": 34.93,
+        "rank": 1,
+        "l3_rank": 2
       },
       "WR": {
-        "ppg": 32.75,
-        "l3_ppg": 36.7,
-        "rank": 12,
-        "l3_rank": 8
+        "ppg": 34.65,
+        "l3_ppg": 45.73,
+        "rank": 5,
+        "l3_rank": 1
       },
       "TE": {
-        "ppg": 12.7,
-        "l3_ppg": 10.27,
-        "rank": 17,
-        "l3_rank": 17
+        "ppg": 12.63,
+        "l3_ppg": 12.6,
+        "rank": 19,
+        "l3_rank": 14
       }
     },
     "JAX": {
       "QB": {
-        "ppg": 15.24,
-        "l3_ppg": 21.76,
-        "rank": 23,
-        "l3_rank": 4
+        "ppg": 15.74,
+        "l3_ppg": 22.1,
+        "rank": 19,
+        "l3_rank": 2
       },
       "RB": {
-        "ppg": 16.78,
-        "l3_ppg": 16.67,
-        "rank": 31,
-        "l3_rank": 29
+        "ppg": 16.32,
+        "l3_ppg": 11.2,
+        "rank": 32,
+        "l3_rank": 32
       },
       "WR": {
-        "ppg": 30.75,
-        "l3_ppg": 32.17,
-        "rank": 19,
-        "l3_rank": 13
+        "ppg": 32.61,
+        "l3_ppg": 40.83,
+        "rank": 13,
+        "l3_rank": 5
       },
       "TE": {
-        "ppg": 10.95,
-        "l3_ppg": 10.23,
-        "rank": 26,
-        "l3_rank": 18
+        "ppg": 10.29,
+        "l3_ppg": 6.27,
+        "rank": 29,
+        "l3_rank": 31
       }
     },
     "ARI": {
       "QB": {
-        "ppg": 20.39,
-        "l3_ppg": 17.77,
+        "ppg": 19.73,
+        "l3_ppg": 14.79,
         "rank": 5,
-        "l3_rank": 12
+        "l3_rank": 21
       },
       "RB": {
-        "ppg": 21.64,
-        "l3_ppg": 28.07,
-        "rank": 18,
-        "l3_rank": 9
+        "ppg": 22.25,
+        "l3_ppg": 26.5,
+        "rank": 15,
+        "l3_rank": 8
       },
       "WR": {
-        "ppg": 33.46,
-        "l3_ppg": 31.03,
+        "ppg": 33.45,
+        "l3_ppg": 32.03,
         "rank": 10,
-        "l3_rank": 17
+        "l3_rank": 16
       },
       "TE": {
-        "ppg": 17,
-        "l3_ppg": 20,
-        "rank": 3,
-        "l3_rank": 2
+        "ppg": 16.05,
+        "l3_ppg": 14,
+        "rank": 4,
+        "l3_rank": 9
       }
     },
     "CIN": {
       "QB": {
-        "ppg": 16.32,
-        "l3_ppg": 10.75,
+        "ppg": 16.78,
+        "l3_ppg": 17.71,
         "rank": 16,
-        "l3_rank": 28
+        "l3_rank": 12
       },
       "RB": {
-        "ppg": 21.08,
-        "l3_ppg": 19.47,
+        "ppg": 21.14,
+        "l3_ppg": 20.07,
         "rank": 19,
-        "l3_rank": 23
+        "l3_rank": 18
       },
       "WR": {
-        "ppg": 30.35,
-        "l3_ppg": 31.4,
-        "rank": 21,
-        "l3_rank": 16
+        "ppg": 30.28,
+        "l3_ppg": 34.27,
+        "rank": 23,
+        "l3_rank": 11
       },
       "TE": {
-        "ppg": 13.92,
-        "l3_ppg": 8.5,
+        "ppg": 13.68,
+        "l3_ppg": 7.87,
         "rank": 13,
-        "l3_rank": 22
+        "l3_rank": 26
       }
     },
     "NE": {
       "QB": {
-        "ppg": 15.45,
-        "l3_ppg": 13.6,
-        "rank": 22,
+        "ppg": 16.05,
+        "l3_ppg": 13.69,
+        "rank": 17,
         "l3_rank": 24
       },
       "RB": {
-        "ppg": 24.15,
-        "l3_ppg": 38.7,
-        "rank": 9,
-        "l3_rank": 1
+        "ppg": 23.56,
+        "l3_ppg": 21.9,
+        "rank": 10,
+        "l3_rank": 15
       },
       "WR": {
-        "ppg": 37.09,
-        "l3_ppg": 34.25,
+        "ppg": 36.52,
+        "l3_ppg": 27,
         "rank": 4,
-        "l3_rank": 10
+        "l3_rank": 23
       },
       "TE": {
-        "ppg": 9.34,
-        "l3_ppg": 2.85,
+        "ppg": 9.98,
+        "l3_ppg": 8.55,
         "rank": 32,
-        "l3_rank": 32
+        "l3_rank": 25
       }
     },
     "KC": {
       "QB": {
-        "ppg": 9.61,
-        "l3_ppg": 12.27,
+        "ppg": 9.66,
+        "l3_ppg": 8.83,
         "rank": 32,
-        "l3_rank": 27
+        "l3_rank": 31
       },
       "RB": {
-        "ppg": 19.26,
-        "l3_ppg": 17.17,
-        "rank": 28,
+        "ppg": 18.95,
+        "l3_ppg": 15.53,
+        "rank": 26,
         "l3_rank": 28
       },
       "WR": {
-        "ppg": 20.78,
-        "l3_ppg": 21.23,
+        "ppg": 19.78,
+        "l3_ppg": 12.97,
         "rank": 32,
-        "l3_rank": 28
+        "l3_rank": 32
       },
       "TE": {
-        "ppg": 15.09,
-        "l3_ppg": 10.13,
-        "rank": 7,
-        "l3_rank": 19
+        "ppg": 15.57,
+        "l3_ppg": 14.13,
+        "rank": 5,
+        "l3_rank": 8
       }
     },
     "MIN": {
       "QB": {
-        "ppg": 10.5,
-        "l3_ppg": 14.64,
+        "ppg": 11.31,
+        "l3_ppg": 17.4,
         "rank": 31,
-        "l3_rank": 20
+        "l3_rank": 13
       },
       "RB": {
-        "ppg": 18.24,
-        "l3_ppg": 19.3,
+        "ppg": 18.05,
+        "l3_ppg": 20.5,
         "rank": 30,
-        "l3_rank": 24
+        "l3_rank": 17
       },
       "WR": {
-        "ppg": 25.84,
-        "l3_ppg": 30.6,
+        "ppg": 25.95,
+        "l3_ppg": 28.63,
         "rank": 30,
-        "l3_rank": 18
+        "l3_rank": 20
       },
       "TE": {
-        "ppg": 9.62,
-        "l3_ppg": 10.5,
-        "rank": 31,
-        "l3_rank": 16
+        "ppg": 10.88,
+        "l3_ppg": 17.97,
+        "rank": 26,
+        "l3_rank": 2
       }
     },
     "TB": {
       "QB": {
-        "ppg": 15.99,
-        "l3_ppg": 20.26,
-        "rank": 19,
-        "l3_rank": 6
+        "ppg": 15.24,
+        "l3_ppg": 15.83,
+        "rank": 23,
+        "l3_rank": 18
       },
       "RB": {
-        "ppg": 20.03,
-        "l3_ppg": 35.55,
-        "rank": 24,
-        "l3_rank": 2
+        "ppg": 18.92,
+        "l3_ppg": 25.93,
+        "rank": 27,
+        "l3_rank": 11
       },
       "WR": {
-        "ppg": 32.55,
-        "l3_ppg": 38.7,
-        "rank": 13,
-        "l3_rank": 6
+        "ppg": 31.84,
+        "l3_ppg": 33.8,
+        "rank": 16,
+        "l3_rank": 12
       },
       "TE": {
-        "ppg": 14.99,
-        "l3_ppg": 16.5,
-        "rank": 9,
-        "l3_rank": 4
+        "ppg": 14.61,
+        "l3_ppg": 14.47,
+        "rank": 7,
+        "l3_rank": 7
       }
     },
     "LAC": {
       "QB": {
-        "ppg": 13.32,
-        "l3_ppg": 15.89,
+        "ppg": 13.91,
+        "l3_ppg": 18.41,
         "rank": 26,
-        "l3_rank": 17
+        "l3_rank": 10
       },
       "RB": {
-        "ppg": 24.21,
-        "l3_ppg": 33.8,
-        "rank": 8,
+        "ppg": 23.93,
+        "l3_ppg": 31.47,
+        "rank": 9,
         "l3_rank": 4
       },
       "WR": {
-        "ppg": 32.91,
-        "l3_ppg": 26.4,
-        "rank": 11,
-        "l3_rank": 23
+        "ppg": 31.91,
+        "l3_ppg": 22.3,
+        "rank": 15,
+        "l3_rank": 29
       },
       "TE": {
-        "ppg": 11.82,
-        "l3_ppg": 17.37,
-        "rank": 21,
-        "l3_rank": 3
+        "ppg": 11.86,
+        "l3_ppg": 13.83,
+        "rank": 22,
+        "l3_rank": 11
       }
     },
     "WAS": {
       "QB": {
-        "ppg": 17.77,
-        "l3_ppg": 15.93,
-        "rank": 12,
-        "l3_rank": 16
+        "ppg": 18.46,
+        "l3_ppg": 18.55,
+        "rank": 10,
+        "l3_rank": 9
       },
       "RB": {
-        "ppg": 20.1,
-        "l3_ppg": 24.03,
-        "rank": 23,
-        "l3_rank": 14
+        "ppg": 19.28,
+        "l3_ppg": 18.9,
+        "rank": 25,
+        "l3_rank": 20
       },
       "WR": {
-        "ppg": 31.84,
-        "l3_ppg": 21.6,
-        "rank": 17,
-        "l3_rank": 27
+        "ppg": 33.6,
+        "l3_ppg": 32.8,
+        "rank": 8,
+        "l3_rank": 14
       },
       "TE": {
-        "ppg": 20.21,
-        "l3_ppg": 23.37,
-        "rank": 1,
-        "l3_rank": 1
+        "ppg": 18.97,
+        "l3_ppg": 15.3,
+        "rank": 2,
+        "l3_rank": 4
       }
     },
     "HOU": {
       "QB": {
-        "ppg": 15.84,
-        "l3_ppg": 12.34,
+        "ppg": 15.74,
+        "l3_ppg": 9.76,
         "rank": 20,
-        "l3_rank": 26
+        "l3_rank": 29
       },
       "RB": {
-        "ppg": 22.61,
-        "l3_ppg": 19.67,
-        "rank": 15,
-        "l3_rank": 22
+        "ppg": 21.75,
+        "l3_ppg": 15.83,
+        "rank": 18,
+        "l3_rank": 26
       },
       "WR": {
-        "ppg": 30.84,
-        "l3_ppg": 25.13,
-        "rank": 18,
-        "l3_rank": 25
+        "ppg": 30.58,
+        "l3_ppg": 23.3,
+        "rank": 19,
+        "l3_rank": 27
       },
       "TE": {
-        "ppg": 9.95,
-        "l3_ppg": 9.67,
-        "rank": 29,
-        "l3_rank": 20
+        "ppg": 10.85,
+        "l3_ppg": 11.2,
+        "rank": 27,
+        "l3_rank": 18
       }
     },
     "BUF": {
       "QB": {
-        "ppg": 14.47,
-        "l3_ppg": 8.05,
+        "ppg": 15.07,
+        "l3_ppg": 10.95,
         "rank": 24,
-        "l3_rank": 31
+        "l3_rank": 28
       },
       "RB": {
-        "ppg": 22.58,
-        "l3_ppg": 17.2,
+        "ppg": 22.13,
+        "l3_ppg": 16.07,
         "rank": 16,
-        "l3_rank": 27
+        "l3_rank": 25
       },
       "WR": {
-        "ppg": 30.75,
-        "l3_ppg": 19.37,
-        "rank": 20,
-        "l3_rank": 29
+        "ppg": 30.32,
+        "l3_ppg": 17.63,
+        "rank": 21,
+        "l3_rank": 30
       },
       "TE": {
-        "ppg": 12.05,
-        "l3_ppg": 8.97,
-        "rank": 20,
-        "l3_rank": 21
+        "ppg": 13.17,
+        "l3_ppg": 15,
+        "rank": 15,
+        "l3_rank": 5
       }
     },
     "ATL": {
       "QB": {
-        "ppg": 19.69,
-        "l3_ppg": 22.83,
-        "rank": 6,
-        "l3_rank": 3
+        "ppg": 19.32,
+        "l3_ppg": 12.78,
+        "rank": 8,
+        "l3_rank": 26
       },
       "RB": {
-        "ppg": 27.15,
-        "l3_ppg": 31.6,
-        "rank": 3,
-        "l3_rank": 8
+        "ppg": 27.38,
+        "l3_ppg": 28.7,
+        "rank": 2,
+        "l3_rank": 5
       },
       "WR": {
-        "ppg": 34.81,
-        "l3_ppg": 37.35,
-        "rank": 5,
-        "l3_rank": 7
+        "ppg": 34.1,
+        "l3_ppg": 24.4,
+        "rank": 7,
+        "l3_rank": 25
       },
       "TE": {
-        "ppg": 13.23,
-        "l3_ppg": 15.05,
-        "rank": 14,
+        "ppg": 12.84,
+        "l3_ppg": 14.55,
+        "rank": 16,
         "l3_rank": 6
       }
     },
     "DET": {
       "QB": {
-        "ppg": 21.9,
-        "l3_ppg": 18.51,
+        "ppg": 21.11,
+        "l3_ppg": 18.93,
         "rank": 2,
-        "l3_rank": 10
+        "l3_rank": 8
       },
       "RB": {
-        "ppg": 20.85,
-        "l3_ppg": 32.67,
-        "rank": 20,
-        "l3_rank": 6
+        "ppg": 20.52,
+        "l3_ppg": 33.23,
+        "rank": 21,
+        "l3_rank": 3
       },
       "WR": {
-        "ppg": 33.55,
-        "l3_ppg": 29.83,
-        "rank": 8,
-        "l3_rank": 20
+        "ppg": 33.33,
+        "l3_ppg": 34.83,
+        "rank": 11,
+        "l3_rank": 9
       },
       "TE": {
-        "ppg": 20.05,
-        "l3_ppg": 6.73,
-        "rank": 2,
-        "l3_rank": 29
+        "ppg": 19.13,
+        "l3_ppg": 7.8,
+        "rank": 1,
+        "l3_rank": 27
       }
     },
     "PIT": {
       "QB": {
-        "ppg": 12.52,
-        "l3_ppg": 14.32,
+        "ppg": 12.55,
+        "l3_ppg": 7.54,
         "rank": 28,
-        "l3_rank": 21
+        "l3_rank": 32
       },
       "RB": {
-        "ppg": 20.15,
-        "l3_ppg": 24.93,
-        "rank": 22,
-        "l3_rank": 12
+        "ppg": 19.96,
+        "l3_ppg": 16.4,
+        "rank": 23,
+        "l3_rank": 24
       },
       "WR": {
-        "ppg": 29.61,
-        "l3_ppg": 32.27,
-        "rank": 22,
-        "l3_rank": 12
+        "ppg": 29.96,
+        "l3_ppg": 24.97,
+        "rank": 24,
+        "l3_rank": 24
       },
       "TE": {
-        "ppg": 11.42,
-        "l3_ppg": 7.97,
+        "ppg": 11.36,
+        "l3_ppg": 6.93,
         "rank": 23,
-        "l3_rank": 25
+        "l3_rank": 30
       }
     },
     "NYJ": {
       "QB": {
         "ppg": 15.71,
-        "l3_ppg": 19.13,
+        "l3_ppg": 17.13,
         "rank": 21,
-        "l3_rank": 8
+        "l3_rank": 14
       },
       "RB": {
         "ppg": 24.03,
-        "l3_ppg": 22.13,
-        "rank": 10,
-        "l3_rank": 18
+        "l3_ppg": 21.25,
+        "rank": 8,
+        "l3_rank": 16
       },
       "WR": {
         "ppg": 27.68,
-        "l3_ppg": 24.73,
-        "rank": 27,
-        "l3_rank": 26
+        "l3_ppg": 22.6,
+        "rank": 28,
+        "l3_rank": 28
       },
       "TE": {
         "ppg": 13.98,
-        "l3_ppg": 11.97,
-        "rank": 12,
-        "l3_rank": 13
+        "l3_ppg": 13.2,
+        "rank": 11,
+        "l3_rank": 12
       }
     },
     "DAL": {
       "QB": {
-        "ppg": 22.58,
-        "l3_ppg": 28.54,
+        "ppg": 21.33,
+        "l3_ppg": 20.08,
         "rank": 1,
-        "l3_rank": 1
+        "l3_rank": 6
       },
       "RB": {
-        "ppg": 24.24,
-        "l3_ppg": 26.43,
-        "rank": 7,
-        "l3_rank": 11
+        "ppg": 25.28,
+        "l3_ppg": 18.7,
+        "rank": 5,
+        "l3_rank": 21
       },
       "WR": {
-        "ppg": 39.24,
-        "l3_ppg": 55.4,
-        "rank": 2,
-        "l3_rank": 1
+        "ppg": 37.25,
+        "l3_ppg": 45.23,
+        "rank": 3,
+        "l3_rank": 2
       },
       "TE": {
-        "ppg": 11.53,
-        "l3_ppg": 6.73,
-        "rank": 22,
-        "l3_rank": 30
+        "ppg": 11.92,
+        "l3_ppg": 7.8,
+        "rank": 21,
+        "l3_rank": 28
       }
     },
     "BAL": {
       "QB": {
         "ppg": 18.37,
-        "l3_ppg": 19.25,
-        "rank": 9,
-        "l3_rank": 7
+        "l3_ppg": 20.75,
+        "rank": 11,
+        "l3_rank": 4
       },
       "RB": {
         "ppg": 19.67,
-        "l3_ppg": 22.53,
-        "rank": 26,
-        "l3_rank": 17
+        "l3_ppg": 23.15,
+        "rank": 24,
+        "l3_rank": 14
       },
       "WR": {
         "ppg": 32.14,
-        "l3_ppg": 31.57,
-        "rank": 16,
-        "l3_rank": 15
+        "l3_ppg": 39.75,
+        "rank": 14,
+        "l3_rank": 7
       },
       "TE": {
         "ppg": 14.18,
-        "l3_ppg": 15.4,
-        "rank": 11,
-        "l3_rank": 5
+        "l3_ppg": 20.45,
+        "rank": 10,
+        "l3_rank": 1
       }
     },
     "LV": {
       "QB": {
         "ppg": 19.68,
-        "l3_ppg": 15.17,
-        "rank": 7,
-        "l3_rank": 19
+        "l3_ppg": 14.95,
+        "rank": 6,
+        "l3_rank": 20
       },
       "RB": {
         "ppg": 25.16,
-        "l3_ppg": 23.57,
-        "rank": 5,
-        "l3_rank": 16
+        "l3_ppg": 24.95,
+        "rank": 7,
+        "l3_rank": 12
       },
       "WR": {
         "ppg": 34.57,
-        "l3_ppg": 32.93,
+        "l3_ppg": 27.75,
         "rank": 6,
-        "l3_rank": 11
+        "l3_rank": 22
       },
       "TE": {
         "ppg": 16.08,
-        "l3_ppg": 12.53,
-        "rank": 5,
-        "l3_rank": 10
+        "l3_ppg": 16.35,
+        "rank": 3,
+        "l3_rank": 3
       }
     },
     "MIA": {
       "QB": {
-        "ppg": 16.88,
-        "l3_ppg": 9.19,
-        "rank": 14,
-        "l3_rank": 30
+        "ppg": 17.38,
+        "l3_ppg": 16.79,
+        "rank": 15,
+        "l3_rank": 15
       },
       "RB": {
-        "ppg": 24.28,
-        "l3_ppg": 24.93,
+        "ppg": 25.28,
+        "l3_ppg": 28.37,
         "rank": 6,
-        "l3_rank": 13
+        "l3_rank": 6
       },
       "WR": {
-        "ppg": 28.65,
-        "l3_ppg": 30.13,
-        "rank": 25,
-        "l3_rank": 19
+        "ppg": 30.45,
+        "l3_ppg": 40.17,
+        "rank": 20,
+        "l3_rank": 6
       },
       "TE": {
-        "ppg": 15.04,
-        "l3_ppg": 7.97,
-        "rank": 8,
-        "l3_rank": 26
+        "ppg": 14.42,
+        "l3_ppg": 9.23,
+        "rank": 9,
+        "l3_rank": 24
       }
     }
   }
