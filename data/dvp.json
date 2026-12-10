@@ -2,7 +2,7 @@
   "season": 2026,
   "through_week": 13,
   "last_n": 3,
-  "updated": "2026-12-08T21:22:23.535Z",
+  "updated": "2026-12-10T00:05:06.075Z",
   "defense": {
     "SF": {
       "QB": {
@@ -324,7 +324,7 @@
         "l3_rank": 11
       },
       "RB": {
-        "ppg": 27.54,
+        "ppg": 27.66,
         "l3_ppg": 34.93,
         "rank": 1,
         "l3_rank": 2
